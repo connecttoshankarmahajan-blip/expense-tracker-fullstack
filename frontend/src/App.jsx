@@ -7,7 +7,7 @@ function App() {
 
   // १. सर्व खर्च लोड करणे
   const fetchExpenses = () => {
-    fetch('http://localhost:5000/api/expenses')
+    fetch('https://expense-tracker-fullstack-qgph.onrender.com/api/expenses')
       .then(res => res.json())
       .then(data => setExpenses(data))
       .catch(err => console.error(err));
@@ -22,7 +22,7 @@ function App() {
     e.preventDefault();
     if (!title.trim() || !amount) return;
 
-    fetch('http://localhost:5000/api/expenses', {
+    fetch('https://expense-tracker-fullstack-qgph.onrender.com/api/expenses', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({ title, amount })
@@ -38,7 +38,7 @@ function App() {
 
   // ३. खर्च डिलीट करणे
   const handleDelete = (id) => {
-    fetch(`http://localhost:5000/api/expenses/${id}`, { method: 'DELETE' })
+    fetch(`https://expense-tracker-fullstack-qgph.onrender.com/api/expenses/${id}`, { method: 'DELETE' })
       .then(() => fetchExpenses())
       .catch(err => console.error(err));
   };
