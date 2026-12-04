@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 
 function App() {
-  const API_URL = 'https://expense-tracker-fullstack-qsph.onrender.com';
+  const API_URL = 'https://expense-tracker-fullstack-qgph.onrender.com';
 
   // Authentication States
   const [token, setToken] = useState(localStorage.getItem('token') || "");
